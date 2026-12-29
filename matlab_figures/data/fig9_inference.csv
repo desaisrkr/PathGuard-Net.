@@ -1,0 +1,7 @@
+Component,Amortised_ms
+D3QN global planner (network),0.208
+Occupancy grid build (NumPy),0.29
+PPO local controller (LSTM + heads),0.199
+"GACM (K=4, N=4) incl. encoder",0.381
+FiLM conditioning,0.042
+Safety filter (NumPy),0.816

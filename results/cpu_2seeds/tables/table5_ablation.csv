@@ -1,0 +1,8 @@
+Configuration,Runs,MSR,CAR,CLMR
+Full PathGuard-Net,1,99.0,99.98,63.0
+w/o D3QN (PPO-only flat),1,96.0,99.94,63.6
+w/o GACM,1,98.5,99.97,65.2
+w/o Hierarchical reward,1,97.0,99.95,64.9
+w/o FiLM conditioning,1,98.8,99.98,62.8
+w/o distance encoding,1,98.5,99.98,65.3
+w/o safety filter,1,94.8,99.95,65.5

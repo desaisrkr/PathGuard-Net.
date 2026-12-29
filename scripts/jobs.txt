@@ -1,0 +1,28 @@
+main|PathGuard-Net|0
+main|PathGuard-Net|1
+main|SAC-UAV|0
+main|SAC-UAV|1
+main|TD3-UAV|0
+main|TD3-UAV|1
+main|DDPG-Nav|0
+main|DDPG-Nav|1
+main|DQN-Nav|0
+main|DQN-Nav|1
+ablation|w/o D3QN (PPO-only flat)|0
+ablation|w/o GACM|0
+ablation|w/o Hierarchical reward|0
+ablation|w/o FiLM conditioning|0
+ablation|w/o distance encoding|0
+ablation|w/o safety filter|0
+main|HDRL-Baseline|0
+main|HDRL-Baseline|1
+main|A*-DRL|0
+main|A*-DRL|1
+main|PPO-Flat|0
+main|PPO-Flat|1
+sensitivity|default|0
+sensitivity|T_g=5|0
+sensitivity|T_g=20|0
+sensitivity|T_g=50|0
+sensitivity|heads=1|0
+sensitivity|heads=8|0

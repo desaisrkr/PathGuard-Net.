@@ -1,0 +1,8 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/tune_2
+  tune w4=0.20 (comm weight)    seed 100: val MSR  99.5  CAR 99.99  CLMR  68.4  CLMR_uav  85.8  (23.4 min)
+tuning summary (validation only):
+                       val_MSR  val_CLMR   score
+candidate                                       
+w4=0.20 (comm weight)     99.5     68.42  100.18
+tuning: selected 'w4=0.20 (comm weight)'
+ALL DONE in 0.39 h

@@ -1,0 +1,8 @@
+Component,Latency_ms,Frequency,Amortised_ms,Device
+D3QN global planner (network),2.077,every 10 steps,0.208,CPU
+Occupancy grid build (NumPy),2.901,every 10 steps,0.29,CPU
+PPO local controller (LSTM + heads),0.199,every step,0.199,CPU
+"GACM (K=4, N=4) incl. encoder",0.381,every step,0.381,CPU
+FiLM conditioning,0.042,every step,0.042,CPU
+Safety filter (NumPy),0.816,every step,0.816,CPU
+Total,,,1.936,CPU

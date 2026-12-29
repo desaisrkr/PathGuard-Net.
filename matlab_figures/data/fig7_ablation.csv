@@ -1,0 +1,8 @@
+Configuration,MSR
+Full PathGuard-Net,99.0
+w/o D3QN (PPO-only flat),96.0
+w/o GACM,98.5
+w/o Hierarchical reward,97.0
+w/o FiLM conditioning,98.75
+w/o distance encoding,98.5
+w/o safety filter,94.75

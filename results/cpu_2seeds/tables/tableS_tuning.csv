@@ -1,0 +1,5 @@
+candidate,runs,val_MSR,val_CAR,val_CLMR,val_CLMR_uav
+w4=0.20 (comm weight),1,99.5,99.99,68.42,85.77
+paper-default,1,99.25,99.99,68.57,85.03
+ent=0.005,1,98.5,99.97,67.59,85.41
+curr_frac=0.3,1,98.5,99.97,65.26,84.82

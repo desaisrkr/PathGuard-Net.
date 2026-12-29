@@ -1,0 +1,23 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_main-PPO-Flat-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== main | PPO-Flat | seed 0 | 300,000 steps | device cpu
+  [PPO-Flat seed 0]    51,200 steps | val MSR  71.2  CAR 100.0  CLMR  61.0 | 1,589 steps/s
+  [PPO-Flat seed 0]   100,352 steps | val MSR  78.1  CAR  99.9  CLMR  49.0 | 1,545 steps/s
+  [PPO-Flat seed 0]   151,552 steps | val MSR  91.2  CAR 100.0  CLMR  65.2 | 1,531 steps/s
+  [PPO-Flat seed 0]   200,704 steps | val MSR  86.9  CAR 100.0  CLMR  68.4 | 1,506 steps/s
+  [PPO-Flat seed 0]   251,904 steps | val MSR  88.8  CAR 100.0  CLMR  64.9 | 1,487 steps/s
+  [PPO-Flat seed 0]   299,008 steps | val MSR  83.8  CAR 100.0  CLMR  62.9 
+    test SimNav-Base  N=4: MSR  88.8  CAR 99.96  CLMR  68.0  CLMR_uav  82.2  E 1.34 Wh  T 29.3 s  (8s)
+    test SimNav-Ext   N=4: MSR  77.0  CAR 99.93  CLMR  52.1  CLMR_uav  67.7  E 1.57 Wh  T 34.1 s  (12s)
+    test SimNav-Comm  N=4: MSR  88.5  CAR 99.96  CLMR  47.5  CLMR_uav  65.7  E 1.31 Wh  T 28.6 s  (7s)
+ALL DONE in 0.06 h
+
+table1_main
+  Method  Runs  MSR   CAR CAR_mission CLMR CLMR_uav Energy_Wh Time_s SwarmSR
+PPO-Flat     1 88.8 99.96        97.0 68.0     82.2      1.34   29.3    64.0
+
+table3_cross
+  Method SimNav-Ext MSR SimNav-Ext CAR SimNav-Ext CLMR SimNav-Comm MSR SimNav-Comm CAR SimNav-Comm CLMR
+PPO-Flat           77.0          99.93            52.1            88.5           99.96             47.5
+figures saved to cpu/job_main-PPO-Flat-0_/figures ['fig3_main_rates.png', 'fig5_convergence.png', 'fig4_transfer.png']
+no PathGuard-Net checkpoint

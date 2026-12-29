@@ -1,0 +1,17 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_ablation-w_o_FiLM_conditioning-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== ablation | w/o FiLM conditioning | seed 0 | 300,000 steps | device cpu
+  [w/o FiLM conditioning seed 0]    51,200 steps | val MSR  86.2  CAR  99.9  CLMR  62.2 | eps 0.46 | towards-goal 0.34 | 195 steps/s
+  [w/o FiLM conditioning seed 0]   100,352 steps | val MSR  96.9  CAR 100.0  CLMR  61.9 | eps 0.05 | towards-goal 0.56 | 181 steps/s
+  [w/o FiLM conditioning seed 0]   151,552 steps | val MSR  98.1  CAR 100.0  CLMR  66.8 | eps 0.05 | towards-goal 0.59 | 178 steps/s
+  [w/o FiLM conditioning seed 0]   200,704 steps | val MSR  98.8  CAR 100.0  CLMR  68.2 | eps 0.05 | towards-goal 0.43 | 177 steps/s
+  [w/o FiLM conditioning seed 0]   251,904 steps | val MSR  99.4  CAR 100.0  CLMR  63.7 | eps 0.05 | towards-goal 0.45 | 176 steps/s
+  [w/o FiLM conditioning seed 0]   299,008 steps | val MSR  97.5  CAR 100.0  CLMR  66.9 
+    test SimNav-Base  N=4: MSR  98.8  CAR 99.98  CLMR  62.8  CLMR_uav  83.2  E 1.14 Wh  T 24.9 s  (9s)
+ALL DONE in 0.48 h
+
+table5_ablation
+        Configuration  Runs  MSR   CAR CLMR
+w/o FiLM conditioning     1 98.8 99.98 62.8
+figures saved to cpu/job_ablation-w_o_FiLM_conditioning-0_/figures ['fig7_ablation.png']
+no PathGuard-Net checkpoint

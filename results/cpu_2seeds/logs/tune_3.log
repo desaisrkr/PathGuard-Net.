@@ -1,0 +1,8 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/tune_3
+  tune curr_frac=0.3            seed 100: val MSR  98.5  CAR 99.97  CLMR  65.3  CLMR_uav  84.8  (23.3 min)
+tuning summary (validation only):
+               val_MSR  val_CLMR  score
+candidate                              
+curr_frac=0.3     98.5     65.26  99.15
+tuning: selected 'curr_frac=0.3'
+ALL DONE in 0.39 h

@@ -1,0 +1,8 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/tune_1
+  tune ent=0.005                seed 100: val MSR  98.5  CAR 99.97  CLMR  67.6  CLMR_uav  85.4  (23.0 min)
+tuning summary (validation only):
+           val_MSR  val_CLMR  score
+candidate                          
+ent=0.005     98.5     67.59  99.18
+tuning: selected 'ent=0.005'
+ALL DONE in 0.38 h
