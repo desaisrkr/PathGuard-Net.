@@ -1,0 +1,23 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_main-SAC-UAV-1_
+using tuned PathGuard-Net settings: hp {} env {}
+=== main | SAC-UAV | seed 1 | 300,000 steps | device cpu
+  [SAC-UAV seed 1]    50,000 steps | val MSR   3.1  CAR 100.0  CLMR  68.5 | 243 steps/s
+  [SAC-UAV seed 1]   100,000 steps | val MSR  10.0  CAR 100.0  CLMR  66.4 | 229 steps/s
+  [SAC-UAV seed 1]   150,000 steps | val MSR  38.8  CAR 100.0  CLMR  55.6 | 228 steps/s
+  [SAC-UAV seed 1]   200,000 steps | val MSR  63.7  CAR 100.0  CLMR  68.0 | 227 steps/s
+  [SAC-UAV seed 1]   250,000 steps | val MSR  90.0  CAR  99.9  CLMR  66.6 | 224 steps/s
+  [SAC-UAV seed 1]   300,000 steps | val MSR  90.6  CAR  99.9  CLMR  62.8 | 221 steps/s
+    test SimNav-Base  N=4: MSR  91.8  CAR 99.94  CLMR  62.2  CLMR_uav  79.0  E 1.10 Wh  T 23.5 s  (6s)
+    test SimNav-Ext   N=4: MSR  85.8  CAR 99.90  CLMR  50.1  CLMR_uav  69.5  E 1.26 Wh  T 27.0 s  (8s)
+    test SimNav-Comm  N=4: MSR  93.5  CAR 99.96  CLMR  43.6  CLMR_uav  66.3  E 1.08 Wh  T 23.2 s  (5s)
+ALL DONE in 0.38 h
+
+table1_main
+ Method  Runs  MSR   CAR CAR_mission CLMR CLMR_uav Energy_Wh Time_s SwarmSR
+SAC-UAV     1 91.8 99.94        96.5 62.2     79.0      1.10   23.5    72.0
+
+table3_cross
+ Method SimNav-Ext MSR SimNav-Ext CAR SimNav-Ext CLMR SimNav-Comm MSR SimNav-Comm CAR SimNav-Comm CLMR
+SAC-UAV           85.8          99.90            50.1            93.5           99.96             43.6
+figures saved to cpu/job_main-SAC-UAV-1_/figures ['fig3_main_rates.png', 'fig5_convergence.png', 'fig4_transfer.png']
+no PathGuard-Net checkpoint

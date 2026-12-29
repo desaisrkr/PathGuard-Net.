@@ -1,0 +1,8 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/tune_0
+  tune paper-default            seed 100: val MSR  99.2  CAR 99.99  CLMR  68.6  CLMR_uav  85.0  (23.1 min)
+tuning summary (validation only):
+               val_MSR  val_CLMR  score
+candidate                              
+paper-default    99.25     68.57  99.94
+tuning: selected 'paper-default'
+ALL DONE in 0.38 h

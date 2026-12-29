@@ -1,0 +1,23 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_main-DDPG-Nav-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== main | DDPG-Nav | seed 0 | 300,000 steps | device cpu
+  [DDPG-Nav seed 0]    50,000 steps | val MSR  73.8  CAR  99.9  CLMR  62.8 | 380 steps/s
+  [DDPG-Nav seed 0]   100,000 steps | val MSR  22.5  CAR 100.0  CLMR  60.8 | 364 steps/s
+  [DDPG-Nav seed 0]   150,000 steps | val MSR  80.6  CAR 100.0  CLMR  74.9 | 339 steps/s
+  [DDPG-Nav seed 0]   200,000 steps | val MSR  78.1  CAR 100.0  CLMR  76.5 | 306 steps/s
+  [DDPG-Nav seed 0]   250,000 steps | val MSR  90.0  CAR  99.9  CLMR  74.3 | 304 steps/s
+  [DDPG-Nav seed 0]   300,000 steps | val MSR  89.4  CAR 100.0  CLMR  72.2 | 295 steps/s
+    test SimNav-Base  N=4: MSR  93.5  CAR 99.98  CLMR  70.1  CLMR_uav  81.9  E 1.42 Wh  T 29.7 s  (9s)
+    test SimNav-Ext   N=4: MSR  78.5  CAR 99.89  CLMR  61.1  CLMR_uav  75.6  E 1.69 Wh  T 35.2 s  (15s)
+    test SimNav-Comm  N=4: MSR  89.8  CAR 99.92  CLMR  48.0  CLMR_uav  67.4  E 1.37 Wh  T 28.8 s  (8s)
+ALL DONE in 0.29 h
+
+table1_main
+  Method  Runs  MSR   CAR CAR_mission CLMR CLMR_uav Energy_Wh Time_s SwarmSR
+DDPG-Nav     1 93.5 99.98        98.2 70.1     81.9      1.42   29.7    79.0
+
+table3_cross
+  Method SimNav-Ext MSR SimNav-Ext CAR SimNav-Ext CLMR SimNav-Comm MSR SimNav-Comm CAR SimNav-Comm CLMR
+DDPG-Nav           78.5          99.89            61.1            89.8           99.92             48.0
+figures saved to cpu/job_main-DDPG-Nav-0_/figures ['fig3_main_rates.png', 'fig5_convergence.png', 'fig4_transfer.png']
+no PathGuard-Net checkpoint

@@ -1,0 +1,11 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_sensitivity-heads=8-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== sensitivity | heads=8 | seed 0 | 200,000 steps | device cpu
+  [heads=8 seed 0]    51,200 steps | val MSR  87.5  CAR  99.9  CLMR  65.0 | eps 0.19 | towards-goal 0.53 | 212 steps/s
+  [heads=8 seed 0]   100,352 steps | val MSR  95.0  CAR 100.0  CLMR  59.9 | eps 0.05 | towards-goal 0.52 | 203 steps/s
+  [heads=8 seed 0]   151,552 steps | val MSR  98.1  CAR 100.0  CLMR  68.4 | eps 0.05 | towards-goal 0.54 | 198 steps/s
+  [heads=8 seed 0]   198,656 steps | val MSR 100.0  CAR 100.0  CLMR  61.7 
+    test SimNav-Base  N=4: MSR  98.5  CAR 99.97  CLMR  59.1  CLMR_uav  81.4  E 1.17 Wh  T 25.6 s  (4s)
+ALL DONE in 0.28 h
+figures saved to cpu/job_sensitivity-heads=8-0_/figures []
+no PathGuard-Net checkpoint

@@ -1,0 +1,17 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_ablation-w_o_Hierarchical_reward-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== ablation | w/o Hierarchical reward | seed 0 | 300,000 steps | device cpu
+  [w/o Hierarchical reward seed 0]    51,200 steps | val MSR  89.4  CAR  99.9  CLMR  63.7 | eps 0.46 | towards-goal 0.10 | 239 steps/s
+  [w/o Hierarchical reward seed 0]   100,352 steps | val MSR  92.5  CAR  99.9  CLMR  67.5 | eps 0.05 | towards-goal 0.15 | 225 steps/s
+  [w/o Hierarchical reward seed 0]   151,552 steps | val MSR  98.8  CAR 100.0  CLMR  65.5 | eps 0.05 | towards-goal 0.13 | 219 steps/s
+  [w/o Hierarchical reward seed 0]   200,704 steps | val MSR  99.4  CAR 100.0  CLMR  62.7 | eps 0.05 | towards-goal 0.17 | 217 steps/s
+  [w/o Hierarchical reward seed 0]   251,904 steps | val MSR 100.0  CAR 100.0  CLMR  62.4 | eps 0.05 | towards-goal 0.12 | 213 steps/s
+  [w/o Hierarchical reward seed 0]   299,008 steps | val MSR  98.1  CAR 100.0  CLMR  59.5 
+    test SimNav-Base  N=4: MSR  97.0  CAR 99.95  CLMR  64.9  CLMR_uav  84.1  E 1.03 Wh  T 22.7 s  (8s)
+ALL DONE in 0.40 h
+
+table5_ablation
+          Configuration  Runs  MSR   CAR CLMR
+w/o Hierarchical reward     1 97.0 99.95 64.9
+figures saved to cpu/job_ablation-w_o_Hierarchical_reward-0_/figures ['fig7_ablation.png']
+no PathGuard-Net checkpoint

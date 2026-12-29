@@ -1,0 +1,23 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_main-HDRL-Baseline-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== main | HDRL-Baseline | seed 0 | 300,000 steps | device cpu
+  [HDRL-Baseline seed 0]    51,200 steps | val MSR  51.9  CAR 100.0  CLMR  60.6 | 1,845 steps/s
+  [HDRL-Baseline seed 0]   100,352 steps | val MSR  66.2  CAR 100.0  CLMR  49.2 | 1,691 steps/s
+  [HDRL-Baseline seed 0]   151,552 steps | val MSR  76.9  CAR 100.0  CLMR  56.6 | 1,609 steps/s
+  [HDRL-Baseline seed 0]   200,704 steps | val MSR  75.6  CAR  99.9  CLMR  57.0 | 1,585 steps/s
+  [HDRL-Baseline seed 0]   251,904 steps | val MSR  76.9  CAR  99.9  CLMR  68.5 | 1,540 steps/s
+  [HDRL-Baseline seed 0]   299,008 steps | val MSR  86.9  CAR 100.0  CLMR  61.0 
+    test SimNav-Base  N=4: MSR  82.2  CAR 99.92  CLMR  65.3  CLMR_uav  77.5  E 1.23 Wh  T 26.9 s  (7s)
+    test SimNav-Ext   N=4: MSR  66.8  CAR 99.90  CLMR  55.0  CLMR_uav  70.6  E 1.28 Wh  T 27.8 s  (11s)
+    test SimNav-Comm  N=4: MSR  82.0  CAR 99.93  CLMR  51.1  CLMR_uav  66.0  E 1.21 Wh  T 26.4 s  (8s)
+ALL DONE in 0.06 h
+
+table1_main
+       Method  Runs  MSR   CAR CAR_mission CLMR CLMR_uav Energy_Wh Time_s SwarmSR
+HDRL-Baseline     1 82.2 99.92        93.8 65.3     77.5      1.23   26.9    52.0
+
+table3_cross
+       Method SimNav-Ext MSR SimNav-Ext CAR SimNav-Ext CLMR SimNav-Comm MSR SimNav-Comm CAR SimNav-Comm CLMR
+HDRL-Baseline           66.8          99.90            55.0            82.0           99.93             51.1
+figures saved to cpu/job_main-HDRL-Baseline-0_/figures ['fig3_main_rates.png', 'fig5_convergence.png', 'fig4_transfer.png']
+no PathGuard-Net checkpoint

@@ -1,0 +1,43 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_main-PathGuard-Net-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== main | PathGuard-Net | seed 0 | 300,000 steps | device cpu
+  [PathGuard-Net seed 0]    51,200 steps | val MSR  88.1  CAR  99.9  CLMR  60.3 | eps 0.46 | towards-goal 0.32 | 231 steps/s
+  [PathGuard-Net seed 0]   100,352 steps | val MSR  96.9  CAR  99.9  CLMR  66.3 | eps 0.05 | towards-goal 0.59 | 223 steps/s
+  [PathGuard-Net seed 0]   151,552 steps | val MSR  98.1  CAR 100.0  CLMR  63.2 | eps 0.05 | towards-goal 0.57 | 222 steps/s
+  [PathGuard-Net seed 0]   200,704 steps | val MSR  98.1  CAR 100.0  CLMR  59.6 | eps 0.05 | towards-goal 0.40 | 222 steps/s
+  [PathGuard-Net seed 0]   251,904 steps | val MSR  98.8  CAR 100.0  CLMR  59.7 | eps 0.05 | towards-goal 0.46 | 219 steps/s
+  [PathGuard-Net seed 0]   299,008 steps | val MSR  98.1  CAR 100.0  CLMR  60.3 
+    test SimNav-Base  N=4: MSR  99.0  CAR 99.98  CLMR  63.0  CLMR_uav  83.4  E 1.12 Wh  T 24.5 s  (7s)
+    test SimNav-Ext   N=4: MSR  98.5  CAR 99.97  CLMR  52.7  CLMR_uav  73.6  E 1.28 Wh  T 28.0 s  (14s)
+    test SimNav-Comm  N=4: MSR  99.0  CAR 99.98  CLMR  43.7  CLMR_uav  70.9  E 1.13 Wh  T 24.7 s  (7s)
+    test SimNav-Base  N=1: MSR  99.0  CAR 99.98  CLMR  78.3  CLMR_uav  78.3  E 1.09 Wh  T 23.9 s  (3s)
+    test SimNav-Base  N=8: MSR  98.0  CAR 99.96  CLMR  68.6  CLMR_uav  90.9  E 1.13 Wh  T 24.7 s  (25s)
+ALL DONE in 0.40 h
+
+table1_main
+       Method  Runs  MSR   CAR CAR_mission CLMR CLMR_uav Energy_Wh Time_s SwarmSR
+PathGuard-Net     1 99.0 99.98        99.0 63.0     83.4      1.12   24.5    96.0
+
+table2_stats
+Empty DataFrame
+Columns: []
+Index: []
+
+table3_cross
+       Method SimNav-Ext MSR SimNav-Ext CAR SimNav-Ext CLMR SimNav-Comm MSR SimNav-Comm CAR SimNav-Comm CLMR
+PathGuard-Net           98.5          99.97            52.7            99.0           99.98             43.7
+
+table4_scal
+ UAVs (N)  MSR   CAR CLMR CLMR_uav Energy_Wh Time_s CommLoad
+        1 99.0 99.98 78.3     78.3      1.09   23.9      0.8
+        4 99.0 99.98 63.0     83.4      1.12   24.5      5.6
+        8 98.0 99.96 68.6     90.9      1.13   24.7     18.3
+figures saved to cpu/job_main-PathGuard-Net-0_/figures ['fig3_main_rates.png', 'fig5_convergence.png', 'fig4_transfer.png', 'fig6_scalability.png']
+                          Component  Latency_ms      Frequency  Amortised_ms Device
+      D3QN global planner (network)       1.831 every 10 steps         0.183    CPU
+       Occupancy grid build (NumPy)       2.439 every 10 steps         0.244    CPU
+PPO local controller (LSTM + heads)       0.161     every step         0.161    CPU
+      GACM (K=4, N=4) incl. encoder       0.250     every step         0.250    CPU
+                  FiLM conditioning       0.028     every step         0.028    CPU
+              Safety filter (NumPy)       0.676     every step         0.676    CPU
+                              Total         NaN                        1.542    CPU

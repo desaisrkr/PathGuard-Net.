@@ -1,0 +1,17 @@
+MODE CPU | device cpu | threads 1 | output -> /home/user/runs/cpu/job_ablation-w_o_D3QN__PPO-only_flat_-0_
+using tuned PathGuard-Net settings: hp {} env {}
+=== ablation | w/o D3QN (PPO-only flat) | seed 0 | 300,000 steps | device cpu
+  [w/o D3QN (PPO-only flat) seed 0]    51,200 steps | val MSR  86.2  CAR  99.9  CLMR  66.5 | 371 steps/s
+  [w/o D3QN (PPO-only flat) seed 0]   100,352 steps | val MSR  92.5  CAR  99.9  CLMR  68.6 | 376 steps/s
+  [w/o D3QN (PPO-only flat) seed 0]   151,552 steps | val MSR  96.9  CAR  99.9  CLMR  68.5 | 391 steps/s
+  [w/o D3QN (PPO-only flat) seed 0]   200,704 steps | val MSR  95.6  CAR  99.9  CLMR  63.6 | 394 steps/s
+  [w/o D3QN (PPO-only flat) seed 0]   251,904 steps | val MSR  96.2  CAR  99.9  CLMR  57.1 | 392 steps/s
+  [w/o D3QN (PPO-only flat) seed 0]   299,008 steps | val MSR  95.6  CAR 100.0  CLMR  64.1 
+    test SimNav-Base  N=4: MSR  96.0  CAR 99.94  CLMR  63.6  CLMR_uav  81.6  E 1.05 Wh  T 23.3 s  (9s)
+ALL DONE in 0.22 h
+
+table5_ablation
+           Configuration  Runs  MSR   CAR CLMR
+w/o D3QN (PPO-only flat)     1 96.0 99.94 63.6
+figures saved to cpu/job_ablation-w_o_D3QN__PPO-only_flat_-0_/figures ['fig7_ablation.png']
+no PathGuard-Net checkpoint
