@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results_*/
+matlab_figures/output/
+.ipynb_checkpoints/
